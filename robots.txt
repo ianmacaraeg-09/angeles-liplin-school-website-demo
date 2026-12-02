@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: C:/Program Files/Git/angeles-liplin-school-website-demo/admin
-Sitemap: https://ianmacaraeg-09.github.ioC:/Program Files/Git/angeles-liplin-school-website-demo/sitemap.xml
+Disallow: /angeles-liplin-school-website-demo/admin
+Sitemap: https://ianmacaraeg-09.github.io/angeles-liplin-school-website-demo/sitemap.xml
