@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /angeles-liplin-school-website-demo/admin
+Sitemap: https://ianmacaraeg-09.github.io/angeles-liplin-school-website-demo/sitemap.xml
